@@ -1,11 +1,3 @@
-# ChriSystems
+# Benvenuto su ChriSystems!
 
-ChriSystems è un team dedicato allo sviluppo di progetti software sperimentali
-
-## Tecnologie
-
-- Java
-- Python
-- C++
-- Linux
-- Git
+Scopri di più su di noi: [chrisystems.com](https://chrisystems.com)
