@@ -16,9 +16,9 @@
 ### Altre tecnologie
 ![Skill Icons](https://skills.syvixor.com/api/icons?i=c,html,css,php,assembly,postgresql,cloudflare&perline=12&radius=50)
 
-## Contact
+## Contatti
 
-- [Website](https://chrisystems.com)
+- [Sito](https://chrisystems.com)
 - [Discord](https://discord.gg/5DNUsQYWZT)
 - team@chrisystems.com
 ---
